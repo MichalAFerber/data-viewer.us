@@ -36,8 +36,8 @@ runs locally in your browser.
 - 🫥 **Distraction-free** — the header hides on scroll-down and returns on
   scroll-up, after 5 s, or at the top edge; the footer has a **×** to hide it.
 - 📱 **Mobile-first**, safe-area aware, keyboard-accessible.
-- 🪶 **One file, no build** — `index.html` is self-contained (~240 KB, libraries
-  inline) and works offline, even from `file://`.
+- 🪶 **No build** — `index.html` and `app.js` are self-contained (~286 KB, libraries
+  inline) and work offline, even from `file://`.
 - 📊 **Privacy-friendly analytics** — self-hosted, cookieless
   [Plausible](https://plausible.io/); your files never leave your device.
 
@@ -55,8 +55,9 @@ falls back to the source view automatically.
 
 ## Quick start
 
-**Just open it.** Download [`index.html`](index.html), double-click it — no
-server, no build, no internet needed. Prefer a local server?
+**Just open it.** Download this repository (**Code → Download ZIP**), unzip it, and
+double-click `index.html` — no server, no build, no internet needed. Keep `app.js`
+beside `index.html`; the page needs both. Or serve the folder:
 
 ```sh
 python3 -m http.server 8080   # then open http://localhost:8080
@@ -71,8 +72,8 @@ domain **data-viewer.us** under the project's Custom domains tab.
 
 ## How it works
 
-Everything is in [`index.html`](index.html) — app logic plus three inline
-libraries, so parsing, highlighting, and formatting all work offline:
+The app logic is in [`app.js`](app.js), and [`index.html`](index.html) carries the page
+and three inline libraries, so parsing, highlighting, and formatting all work offline:
 
 - [**highlight.js**](https://github.com/highlightjs/highlight.js) `v11.9.0`
   (BSD-3-Clause) — source-view syntax highlighting.
