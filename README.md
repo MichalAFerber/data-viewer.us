@@ -95,7 +95,7 @@ strict (`default-src 'none'`, no external assets).
 | [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) | 2.305 (subset) | SIL OFL-1.1 |
 
 The file-type icon (favicon and header icon) is from
-[vscode-icons](https://github.com/vscode-icons/vscode-icons) (MIT). Analytics by
+[vscode-icons](https://github.com/vscode-icons/vscode-icons) (CC BY-SA 4.0). Analytics by
 [Plausible](https://plausible.io/).
 
 ## License
